@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Finca Ganadera</string>
+    <string name="datos_de_la_finca">🐄 DATOS DE LA FINCA</string>
+    <string name="n_mero_de_vacas_en_producci_n">Número de vacas en producción</string>
+    <string name="litros_por_vaca_por_d_a">Litros por vaca (por día)</string>
+    <string name="precio_por_litro_o">Precio por litro ($)</string>
+    <string name="costo_de_alimento_por_vaca_por_d_a">Costo de alimento diario </string>
+    <string name="calcular_rentabilidad">Calcular rentabilidad</string>
+    <string name="resultados"> RESULTADOS</string>
+    <string name="total_litros">Total litros: </string>
+    <string name="ganancia">Ganancia: </string>
+    <string name="gastos_alimentaci_n">Gastos alimentación: </string>
+    <string name="utilidad_del_d_a">Utilidad del día: </string>
+    <string name="estado">Estado: </string>
+    <string name="control_ganadero">Control Ganadero</string>
+    <string name="c_lculo_de_producci_n_diaria_y_rentabilidad">Cálculo de producción diaria y rentabilidad</string>
+    <string name="calcular_balance_diario">Calcular Balance Diario</string>
+    <string name="resultados_del_d_a">RESULTADOS DEL DÍA</string>
+    <string name="total_leche">Total Leche</string>
+    <string name="_0_0_ltrs">0.0 Ltrs</string>
+    <string name="ingresos_brutos">Ingresos Brutos</string>
+    <string name="gastos_alimento">Gastos Alimento</string>
+    <string name="_0_00">$ 0,00</string>
+    <string name="_0_000">$ 0,00</string>
+    <string name="utilidad_neta">Utilidad Neta</string>
+    <string name="_0_0000">$ 0,00</string>
+    <string name="es_rentable">ES RENTABLE</string>
+</resources>
